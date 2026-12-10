@@ -5,7 +5,7 @@ const parseId = require('../utils/ParseId');
 
 async function fetchCart(userId) {
   const { rows } = await pool.query(
-    `SELECT p.id AS product_id, p.name, p.price, c.quantity,
+    `SELECT p.*, p.id AS product_id, c.quantity,
           (p.price * c.quantity) AS line_total
    FROM cart_items c
    JOIN products p ON p.id = c.product_id
