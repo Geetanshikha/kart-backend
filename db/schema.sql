@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS users (
 
 -- Extra product columns (safe if they already exist)
 ALTER TABLE products ADD COLUMN IF NOT EXISTS category    VARCHAR(50);
+ALTER TABLE products ADD COLUMN IF NOT EXISTS subcategory VARCHAR(50);
 ALTER TABLE products ADD COLUMN IF NOT EXISTS image_url   TEXT;
 ALTER TABLE products ADD COLUMN IF NOT EXISTS description TEXT;
 ALTER TABLE products ADD COLUMN IF NOT EXISTS stock       INT NOT NULL DEFAULT 100;

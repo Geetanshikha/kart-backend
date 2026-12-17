@@ -86,6 +86,7 @@ REST API for the shopping app: authentication, products, favourites, cart and ch
             name: { type: 'string', example: 'Linen Overshirt' },
             price: { type: 'string', example: '2499.00' },
             category: { type: 'string', example: 'Fashion' },
+            subcategory: { type: 'string', example: 'Shirts' },
             description: { type: 'string' },
             stock: { type: 'integer', example: 50 },
             is_favorite: { type: 'boolean', example: false },

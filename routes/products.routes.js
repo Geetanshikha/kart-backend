@@ -13,6 +13,7 @@ const { getProducts, getProductById } = require('../controllers/products.control
  *     parameters:
  *       - { in: query, name: search,   schema: { type: string } }
  *       - { in: query, name: category, schema: { type: string } }
+ *       - { in: query, name: subCategory, schema: { type: string } }
  *       - { in: query, name: page,     schema: { type: integer, default: 1 } }
  *       - { in: query, name: limit,    schema: { type: integer, default: 20, maximum: 100 } }
  *     responses:
