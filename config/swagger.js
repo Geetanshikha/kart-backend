@@ -10,22 +10,11 @@ module.exports = swaggerJsdoc({
       title: 'Kart Shopping API',
       version: '1.0.0',
       description: `
-REST API for the shopping app: authentication, products, favourites, cart and checkout.
+REST API for the shopping app covering authentication, products, favourites, cart, and checkout.
 
-### Getting started
-1. Create an account with **POST /api/auth/signup** (or log in).
-2. Copy the \`token\` from the response.
-3. Click **Authorize** and paste the token. Swagger adds \`Bearer\` for you.
-4. Try the protected endpoints (favourites, cart, checkout).
+Sign up or log in using the auth endpoints, copy the returned token, and authorize Swagger using the Authorize button (Bearer is added automatically).
 
-### Notes
-- Prices are returned as strings, e.g. \`"2499.00"\`.
-- Protected routes return \`401\` if the token is missing or expired.
-`,
-      contact: {
-        name: 'API Support',
-        email: 'support@example.com',
-      },
+Prices are returned as strings, and protected endpoints require a valid token; otherwise, they return 401 Unauthorized.`,
     },
     servers: [{ url: process.env.BASE_URL || `http://localhost:${PORT}` }],
     tags: [

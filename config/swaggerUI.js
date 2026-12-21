@@ -21,6 +21,10 @@ const customCss = `
   .swagger-ui .info .title small { top: 0; }
   .swagger-ui .info .title small pre.version { background: #4338CA; color: #fff; }
 
+  .swagger-ui .info .title small {
+  display: none !important;
+}
+
   /* Description */
   .swagger-ui .info .description,
   .swagger-ui .info .description p,
@@ -35,6 +39,8 @@ const customCss = `
     background: rgba(128, 128, 128, 0.2);
     font-size: 13px;
   }
+
+
 
   /* Cleaner sections */
   .swagger-ui .scheme-container { box-shadow: none; padding: 16px 0; }
