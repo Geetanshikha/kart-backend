@@ -16,7 +16,7 @@ Sign up or log in using the auth endpoints, copy the returned token, and authori
 
 Prices are returned as strings, and protected endpoints require a valid token; otherwise, they return 401 Unauthorized.`,
     },
-    servers: [{ url: process.env.BASE_URL || `http://localhost:${PORT}` }],
+    servers: [{ url: process.env.BASE_URL || '/' }],
     tags: [
       { name: 'Auth' },
       { name: 'Products' },
