@@ -1,4 +1,3 @@
-
 require('dotenv').config();
 
 const { Pool } = require('pg');
@@ -6,7 +5,7 @@ const { Pool } = require('pg');
 const pool = process.env.DATABASE_URL
   ? new Pool({
     connectionString: process.env.DATABASE_URL,
-    ssl: { rejectUnauthorized: false }, // required by hosted Postgres
+    ssl: true,
     max: 10,
   })
   : new Pool({
@@ -18,5 +17,3 @@ const pool = process.env.DATABASE_URL
   });
 
 module.exports = pool;
-
-
